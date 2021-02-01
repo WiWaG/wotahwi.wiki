@@ -1,1 +1,1 @@
-[func_breeze](https://github.com/WiWaG/wotahwi/wiki/)
+[func_breeze](https://github.com/WiWaG/wotahwi/wiki/func_breeze)
