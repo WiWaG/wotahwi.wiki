@@ -8,3 +8,5 @@
    * Inlog button/Ingelogd button
 
 * Content container
+
+* Footer
