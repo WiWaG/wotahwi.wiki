@@ -1,7 +1,7 @@
 ## Task description func_kamers
 
 ## Route 
-wotahwi.nl/kamers
+### wotahwi.nl/kamers
 
 ## View
 
@@ -15,8 +15,9 @@ Overzicht van alle kamers
   * Prijs
   * Button/link naar uitgebreid kamer (kamers/id)
 
-## Model
-Room
+## Model 
+### Room
 
 ## Controller
-RoomController
+### RoomController
+* index
