@@ -7,4 +7,8 @@
 [func_kamers_$id](https://github.com/WiWaG/wotahwi/wiki/func_kamers_$id)\
 [func_login](https://github.com/WiWaG/wotahwi/wiki/func_login)\
 [func_reserveren](https://github.com/WiWaG/wotahwi/wiki/func_reserveren)\
-[func_pay](https://github.com/WiWaG/wotahwi/wiki/func_pay)
+[func_pay](https://github.com/WiWaG/wotahwi/wiki/func_pay)\
+[func_sidenav](https://github.com/WiWaG/wotahwi/wiki/func_sidenav)\
+[func_user](https://github.com/WiWaG/wotahwi/wiki/func_user)\
+[func_admin](https://github.com/WiWaG/wotahwi/wiki/func_admin)\
+[func_about](https://github.com/WiWaG/wotahwi/wiki/func_about)
