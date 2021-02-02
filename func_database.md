@@ -3,3 +3,8 @@
 * Factory ?
 * Seeder ?
 
+### DB - Users Table
+* Migration
+* Factory
+* Seeder ?
+
