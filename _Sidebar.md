@@ -4,3 +4,4 @@
 [func_layout](https://github.com/WiWaG/wotahwi/wiki/func_layout)\
 [func_homepage](https://github.com/WiWaG/wotahwi/wiki/func_homepage)\
 [func_kamers](https://github.com/WiWaG/wotahwi/wiki/func_kamers)
+[func_kamers_$id](https://github.com/WiWaG/wotahwi/wiki/func_kamers_$id)
