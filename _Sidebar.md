@@ -6,3 +6,4 @@
 [func_kamers](https://github.com/WiWaG/wotahwi/wiki/func_kamers)
 [func_kamers_$id](https://github.com/WiWaG/wotahwi/wiki/func_kamers_$id)\
 [func_login](https://github.com/WiWaG/wotahwi/wiki/func_login)\
+[func_reserveren](https://github.com/WiWaG/wotahwi/wiki/func_reserveren)
