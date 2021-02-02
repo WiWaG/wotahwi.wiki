@@ -20,4 +20,4 @@ Overzicht van alle kamers
 
 ## Controller
 ### RoomController
-* index
+* index function
