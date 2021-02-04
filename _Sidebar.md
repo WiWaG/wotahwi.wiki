@@ -11,4 +11,5 @@
 [func_sidenav](https://github.com/WiWaG/wotahwi/wiki/func_sidenav)\
 [func_user](https://github.com/WiWaG/wotahwi/wiki/func_user)\
 [func_admin](https://github.com/WiWaG/wotahwi/wiki/func_admin)\
-[func_about](https://github.com/WiWaG/wotahwi/wiki/func_about)
+[func_about](https://github.com/WiWaG/wotahwi/wiki/func_about)\
+[func_workflow_test](https://github.com/WiWaG/wotahwi/wiki/func_workflow_test)
