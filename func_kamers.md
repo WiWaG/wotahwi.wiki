@@ -1,7 +1,7 @@
 ## Task description func_kamers
 
 ## Route 
-### wotahwi.nl/kamers
+### wotahwi.nl/rooms
 
 ## View
 
