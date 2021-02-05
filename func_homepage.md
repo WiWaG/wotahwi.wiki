@@ -4,3 +4,4 @@
 
 * Welkom tekst met korte omschrijving B&B
 * Button/link naar wotahwi.nl/kamers
+* B&B image gallery
