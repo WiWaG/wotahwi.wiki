@@ -7,6 +7,9 @@
 
 Overzicht van alle kamers
 
+* Sidebar
+  * B&B info
+  * ...
 * Grid voor kamer cards
 * Kamer card
   * Naam
