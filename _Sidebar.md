@@ -12,4 +12,5 @@
 [func_user](https://github.com/WiWaG/wotahwi/wiki/func_user)\
 [func_admin](https://github.com/WiWaG/wotahwi/wiki/func_admin)\
 [func_about](https://github.com/WiWaG/wotahwi/wiki/func_about)\
-[func_workflow_test](https://github.com/WiWaG/wotahwi/wiki/func_workflow_test)
+[func_workflow_test](https://github.com/WiWaG/wotahwi/wiki/func_workflow_test)\
+[func_subscribe](https://github.com/WiWaG/wotahwi/wiki/func_subscribe)\
